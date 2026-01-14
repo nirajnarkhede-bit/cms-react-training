@@ -1,10 +1,10 @@
 'use client';
 
 import Photo from './components/Photo/Photo';
-import { useFetchPhotos } from './hooks/useFetchPhotos';
+import { useFetchPhotos, type Product } from './hooks/useFetchPhotos';
 
 export default function Home() {
-  const { photos, loading, error } = useFetchPhotos();
+  const { photos, loading, error }: { photos: Product[]; loading: boolean; error: string | null } = useFetchPhotos();
 
   return (
     <div style={{ padding: '40px 20px', backgroundColor: '#f5f5f5', minHeight: '100vh' }}>
